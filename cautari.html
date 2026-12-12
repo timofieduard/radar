@@ -243,6 +243,73 @@ header{border-bottom:1px solid var(--b);background:rgba(11,11,10,.85);backdrop-f
 .dp-dl.done{background:rgba(212,255,63,.1);border-color:rgba(212,255,63,.45);color:var(--a)}
 .dp-dl.done small{font-family:"Geist Mono",monospace;font-size:11px;opacity:.75;margin-left:2px}
 .dp-v .dlb{position:absolute;right:10px;bottom:10px;font:700 11px/1 "Geist",sans-serif;padding:5px 8px;border-radius:7px;background:var(--a);color:var(--ink);pointer-events:none}
+
+/* ===== Rafinare design 2026-11-11 ===== */
+:root{--p3:#191815;--line:#24231f;--lime-ink:#0d0f04}
+body{font-family:"Geist","Segoe UI Variable Text","Segoe UI",system-ui,sans-serif;letter-spacing:-.005em}
+body:before{background:radial-gradient(1100px 520px at 100% -20%,rgba(212,255,63,.07),transparent 60%)}
+aside{background:#0d0d0b;backdrop-filter:none;padding:22px 12px}
+.logo{font-size:16px;letter-spacing:-.02em;padding:0 10px 26px}.logo i{box-shadow:none;border-radius:9px;width:30px;height:30px;color:var(--lime-ink)}
+.nav{padding:9px 11px;font-size:13.5px}.nav .ni{width:18px;height:18px;display:grid;place-items:center}
+.nav .ni svg{width:17px;height:17px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.nav.on{box-shadow:none;background:var(--p2)}.nav.on .ni{color:var(--a)}
+.nav .c{font:600 11px/1 "Geist Mono",monospace;background:transparent;color:var(--m);padding:0}.nav.on .c{color:var(--t)}
+header{padding:14px 28px}.search{border-radius:10px;background:var(--p)}
+.btn.pri{box-shadow:none;color:var(--lime-ink)}.btn.pri:hover{background:#e2ff74}
+h1{font-size:34px;font-weight:700;letter-spacing:-.035em;line-height:1.05}.sub{margin:8px 0 22px;max-width:62ch}
+#view{padding:30px 32px 80px}
+/* sumarul listei */
+.rp-sum{display:flex;flex-wrap:wrap;gap:6px 22px;margin:-6px 0 22px;color:var(--m);font-size:13px}
+.rp-sum b{color:var(--t);font:600 14px/1 "Geist Mono",monospace;margin-right:4px;font-variant-numeric:tabular-nums}
+.dp-f button{font-size:12.5px;padding:7px 13px}
+/* carduri produs */
+.p3-grid{gap:16px}
+.p3{background:var(--p);border-color:var(--line);border-radius:14px}
+.p3:hover{transform:translateY(-2px);border-color:#3d3c33}
+.p3-img{aspect-ratio:1/1;background-color:#11110f}
+.p3-img:after{background:linear-gradient(180deg,transparent 62%,rgba(11,11,10,.7))}
+.p3-n{border-radius:6px;font-size:11px}
+.p3-b{padding:13px 14px 14px;gap:6px}
+.p3-b h3{font-size:15px;font-weight:600;line-height:1.3}
+.p3-mag{justify-self:start;font:600 10.5px/1 "Geist Mono",monospace;letter-spacing:.06em;text-transform:uppercase;color:var(--m)}
+.p3-mag.m-nevyk{color:#c8c4b6}.p3-mag.m-lucemira{color:var(--a)}
+.p3-m{justify-content:flex-start;gap:14px;font-size:12px;margin-top:2px}
+.p3-m b{font-family:"Geist Mono",monospace;font-weight:600;font-variant-numeric:tabular-nums}
+.dp-prog{height:3px;border-radius:3px}
+/* pagina produsului */
+.hero.p3-hero,.hero{grid-template-columns:260px minmax(0,1fr);gap:32px;align-items:start}
+.hero .pimg{border-radius:16px;border-color:var(--line)}
+.p3-lbl{margin:22px 0 10px;font:600 10.5px/1 "Geist Mono",monospace;letter-spacing:.1em;color:var(--m)}
+.buy-l{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:6px;max-width:820px}
+.buy-r{position:relative}
+.buy-r a{display:flex;flex-direction:column;gap:3px;padding:10px 12px;border:1px solid var(--line);border-radius:10px;background:var(--p);transition:border-color .15s,background .15s;min-height:54px}
+.buy-r a:hover{border-color:#3d3c33;background:var(--p3)}
+.buy-r b{font-size:12.5px;font-weight:600;line-height:1.3}
+.buy-r small{color:var(--m);font:500 11px/1 "Geist Mono",monospace}
+.buy-x{position:absolute;top:6px;right:6px;width:22px;height:22px;border-radius:6px;color:var(--m);font-size:11px}.buy-x:hover{background:var(--p2);color:var(--t)}
+.buy-add{display:flex;gap:8px;margin:10px 0 4px;max-width:820px}
+.buy-add input{flex:1;min-width:0;padding:9px 12px;border-radius:10px;border:1px solid var(--line);background:var(--p);color:var(--t);font:inherit;outline:0}
+.buy-add input:focus{border-color:#4a4940}
+.ref-g{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:6px}
+.ref-i{width:132px}
+.ref-i img{width:132px;height:132px;object-fit:cover;border-radius:10px;border:1px solid var(--line);display:block;background:#fff}
+.ref-d{display:block;margin-top:6px;font-size:11.5px;color:var(--m);text-align:center}.ref-d:hover{color:var(--t)}
+.stats{gap:0;margin-top:22px;border:1px solid var(--line);border-radius:12px;width:max-content;max-width:100%;overflow:hidden}
+.stats .st{border:0;border-radius:0;background:transparent;padding:12px 20px;min-width:0}
+.stats .st+.st{border-left:1px solid var(--line)}
+.st b{background:none;-webkit-background-clip:initial;color:var(--t);font:600 20px/1.1 "Geist Mono",monospace;font-variant-numeric:tabular-nums}
+.st span{font-size:11.5px}
+/* clipuri fără fișier: card scurt, nu ecran negru */
+.dp-v:has(.nov-l){aspect-ratio:auto;height:132px;background:var(--p3)}
+.nov-l{position:absolute;inset:0;display:flex!important;flex-direction:column;align-items:flex-start;justify-content:flex-end;gap:6px;padding:14px;color:var(--m);font-size:12px;text-align:left;background:repeating-linear-gradient(135deg,transparent 0 10px,rgba(255,255,255,.018) 10px 20px)}
+.nov-l b{color:var(--t);font-size:13px}.nov-l:hover b{color:var(--a)}
+@media (max-width:720px){
+ h1{font-size:28px}#view{padding:20px 16px 70px}
+ .hero.p3-hero,.hero{grid-template-columns:1fr;gap:18px}.hero .pimg{max-width:220px}
+ .buy-l{grid-template-columns:1fr}.stats{width:100%}.stats .st{flex:1;padding:10px 12px}
+}
+.dp-f button{display:inline-flex;align-items:center;gap:7px}.mdot{width:7px;height:7px;border-radius:50%;display:inline-block}.mdot.m-nevyk{background:#c8c4b6}.mdot.m-lucemira{background:var(--a)}
+.ptab{font-size:13px;padding:8px 16px;border-radius:10px}.ptab.on{color:var(--lime-ink)}
 </style></head><body>
 <aside><div class="logo"><i>📡</i>Radar</div><div id="nav"></div></aside>
 <main><header><div class="search">🔍<input id="q" placeholder="Caută produs, advertiser, hook, autor…"></div><div style="flex:1"></div><button class="btn pri" onclick="addProduct()">＋ Produs</button></header><div id="view"></div></main>
@@ -271,7 +338,7 @@ const chip=id=>{const p=prod(id);if(!p)return'<span class="bd">Fără produs</sp
 const empty=(i,t)=>`<div class="empty"><div>${i}</div>${t}</div>`;
 let Q='';
 const match=o=>!Q||JSON.stringify(o).toLowerCase().includes(Q)||((p=>p&&p.nume.toLowerCase().includes(Q))(prod(o.produsId)));
-const navs=[['produse','📦','Produse',()=>ALLP().length],['competitori','🥊','Competitori',()=>compN('')],['postari','📤','Postări',()=>D.postari.length],['statistici','📊','Statistici',()=>Object.keys(((window.BOT_DATA||{}).statistici||{}).conturi||{}).length]];
+const navs=[['produse',`<svg viewBox="0 0 24 24"><path d="M3 7l9-4 9 4-9 4-9-4z"/><path d="M3 7v10l9 4 9-4V7"/><path d="M12 11v10"/></svg>`,'Produse',()=>ALLP().length],['competitori',`<svg viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.2"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6"/><circle cx="17.5" cy="9" r="2.5"/><path d="M16 14.2c2.9.3 5 2.7 5 5.8"/></svg>`,'Competitori',()=>compN('')],['postari',`<svg viewBox="0 0 24 24"><path d="M4 12l16-8-6 16-2.5-6.5L4 12z"/></svg>`,'Postări',()=>D.postari.length],['statistici',`<svg viewBox="0 0 24 24"><path d="M4 20V10"/><path d="M10 20V4"/><path d="M16 20v-7"/><path d="M21 20H3"/></svg>`,'Statistici',()=>Object.keys(((window.BOT_DATA||{}).statistici||{}).conturi||{}).length]];
 function nav(cur){document.getElementById('nav').innerHTML=navs.map(([k,i,t,c])=>`<a class="nav ${cur===k?'on':''}" href="#/${k}"><i class="ni">${i}</i><span class="nt" data-s="${({reclame:'Ads',competitori:'Rivali',video:'Video',postari:'Plan',depostat:'Postez',statistici:'Stats'})[k]||t}">${t}</span><span class="c">${c()}</span></a>`).join('');const on=document.querySelector('#nav .on');on&&on.scrollIntoView&&on.scrollIntoView({block:'nearest',inline:'center'})}
 
 function productCard(p){const c=k=>D[k].filter(x=>x.produsId===p.id).length;
@@ -290,8 +357,8 @@ function notesBox(pid){const ns=st.note.filter(n=>pid?n.produsId===pid:true);
 window.addNote=pid=>{const t=document.getElementById('nt');const v=t.value.trim();if(!v)return;st.note.push({id:'n'+Date.now(),produsId:pid||null,text:v,t:Date.now()});save();render()};
 window.playV=id=>{const v=D.video.find(x=>x.id===id);if(!v)return;document.getElementById('mbox').innerHTML=`<video src="${esc(v.fisier)}" controls autoplay playsinline></video><div style="width:260px"><h3>${esc(v.autor)}</h3><p class="sub">${esc(v.descriere)}</p><div class="meta" style="flex-direction:column;gap:6px"><span>♥ <b>${fmtK(v.likeuri)}</b> like-uri</span><span>📅 ${esc(v.data||'')}</span><span>${esc(v.platforma||'')}</span></div><div style="margin:14px 0">${chip(v.produsId)}</div><div style="display:flex;gap:8px;flex-wrap:wrap"><a class="btn pri" target="_blank" href="${esc(v.url)}">TikTok ↗</a><a class="btn" download href="${esc(v.fisier)}">⬇ Salvează</a><button class="btn" onclick="closeM()">Închide</button></div></div>`;document.getElementById('modal').classList.add('on')};
 window.closeM=()=>{const m=document.getElementById('modal');const vd=m.querySelector('video');if(vd){vd.pause();vd.removeAttribute('src');vd.load()}m.classList.remove('on');document.getElementById('mbox').innerHTML=''};
-window.addProduct=()=>{document.getElementById('mbox').innerHTML=`<div class="f"><h3>Produs nou</h3><input id="fn" placeholder="Nume"><input id="fb" placeholder="Brand"><input id="fu" placeholder="Link"><input id="fp" placeholder="Preț (RON)"><input id="fi" placeholder="Link imagine (opțional)"><textarea id="fd" placeholder="Descriere"></textarea><div style="display:flex;gap:8px"><button class="btn pri" onclick="saveP()">Adaugă</button><button class="btn" onclick="closeM()">Anulează</button></div></div>`;document.getElementById('modal').classList.add('on')};
-window.saveP=()=>{const g=i=>document.getElementById(i).value.trim();if(!g('fn'))return;st.produse.push({id:'u'+Date.now(),nume:g('fn'),brand:g('fb'),url:g('fu'),pret:g('fp')?+g('fp').replace(',','.'):null,moneda:'RON',imagine:g('fi'),descriere:g('fd')});save();closeM();render()};
+window.addProduct=()=>{document.getElementById('mbox').innerHTML=`<div class="f"><h3>Produs nou</h3><input id="fn" placeholder="Nume"><select id="fm">${MAGAZINE.map(([id,n,ic,d])=>`<option value="${id}" ${MF===id?'selected':''}>${ic} ${esc(n)} · ${esc(d)}</option>`).join('')}</select><input id="fb" placeholder="Brand"><input id="fu" placeholder="Link"><input id="fp" placeholder="Preț (RON)"><input id="fi" placeholder="Link imagine (opțional)"><textarea id="fd" placeholder="Descriere"></textarea><div style="display:flex;gap:8px"><button class="btn pri" onclick="saveP()">Adaugă</button><button class="btn" onclick="closeM()">Anulează</button></div></div>`;document.getElementById('modal').classList.add('on')};
+window.saveP=()=>{const g=i=>document.getElementById(i).value.trim();if(!g('fn'))return;st.produse.push({id:'u'+Date.now(),nume:g('fn'),magazin:g('fm'),brand:g('fb'),url:g('fu'),pret:g('fp')?+g('fp').replace(',','.'):null,moneda:'RON',imagine:g('fi'),descriere:g('fd')});save();closeM();render()};
 const PST=['De aprobat','Programat','Postat','Respins'];
 const plb=pl=>`<div class="pl">${(pl||[]).map(x=>`<span class="plb ${/tik/i.test(x)?'tt':''}">${esc(x)}</span>`).join('')}</div>`;
 function postCard(x){return `<div class="pcard" onclick="openPost('${esc(x.id)}')"><div class="pth" ${x.thumb?`style="background-image:url('${esc(x.thumb)}')"`:''}>${x.thumb?'':'🎞️'}</div><div class="pcb"><b>${esc(x.titlu||'Fără titlu')}</b>${plb(x.platforme)}<div onclick="event.stopPropagation()">${chip(x.produsId)}</div>${x.dataProgramata?`<span>📅 ${esc(x.dataProgramata)}</span>`:''}</div></div>`}
@@ -416,7 +483,8 @@ function capOf(c,i){const f=capFolder(c);const BC=window.BOT_CAPTIONS||{};if(Arr
 const clipNr=c=>{const m=(c.id||'').match(/(\d+)$/);return m?parseInt(m[1],10)-1:0};
 const txList=c=>{if(Array.isArray(c.textPeEcran)&&c.textPeEcran.length)return c.textPeEcran;if(c.textPeEcran)return[c.textPeEcran];const T=window.BOT_TEXTE||{};return T[capFolder(c)]||T[capPid(c)]||[]};
 const TXO={};const txOf=c=>{const l=txList(c);return l.length?l[(clipNr(c)+3+(TXO[c.id]||0))%l.length]:''};
-window.dpDl=(b,id)=>{const d=azi();st.depost[id]=Object.assign({},st.depost[id]||{},{descarcat:d});save();
+window.dlBlob=(h,n)=>{const go=u=>{const x=document.createElement('a');x.href=u;x.download=n;document.body.appendChild(x);x.click();setTimeout(()=>{x.remove();if(u.startsWith('blob:'))URL.revokeObjectURL(u)},5000)};if(/^https?:/i.test(h)){fetch(h).then(r=>{if(!r.ok)throw 0;return r.blob()}).then(bl=>go(URL.createObjectURL(bl))).catch(()=>go(h))}else if(location.protocol==='file:'){const p=decodeURIComponent(new URL(h,location.href).pathname).replace(/^\/C:\/Users\/admin\/Cautari\//i,'/');location.href='http://127.0.0.1:8737'+encodeURI(p)+'?n='+encodeURIComponent(n)}else go(h)};
+window.dpDl=(b,id)=>{const _h=b.getAttribute('href')||'';const _e=window.event;if(_e)_e.preventDefault();window.dlBlob(_h,(id||'clip')+'.mp4');const d=azi();st.depost[id]=Object.assign({},st.depost[id]||{},{descarcat:d});save();
  b.classList.add('done');b.innerHTML='✓ Descărcat <small>'+d.slice(8,10)+'.'+d.slice(5,7)+'</small>';const c=b.closest('.dp-c');if(c&&!c.querySelector('.dlb')){const t=document.createElement('span');t.className='dlb';t.textContent='⬇ Descărcat';c.querySelector('.dp-v').appendChild(t)}};
 window.dpAlt=(b,id)=>{const c=findClip(id);if(!c)return;TXO[id]=(TXO[id]||0)+1;const box=b.closest('.dp-ix');const t=box.querySelector('.txt');t.textContent=txOf(c);box.classList.remove('flip');void box.offsetWidth;box.classList.add('flip')};
 window.dpCopy=(b,id)=>{const t=(b.closest('.dp-ix,.dp-cap')||b.parentElement).querySelector('.txt').textContent;const ok=()=>{b.textContent='Copiat ✓';b.classList.add('ok');setTimeout(()=>{b.textContent='Copiază';b.classList.remove('ok')},1600)};
@@ -430,7 +498,7 @@ window.dpExport=()=>{const t=JSON.stringify(st.depost,null,1);const ok=()=>alert
 function dpCard(p,i){const n=dpCount(p),pct=n.gata?Math.round(n.postate/n.gata*100):0;
  return `<a class="dp-p" style="animation-delay:${Math.min(i,10)*35}ms" href="#/depostat/${encodeURIComponent(p.id)}"><span class="dp-ring ${p.imagine?'has-im':''}" style="--v:${pct};${p.imagine?`--im:url('${esc(p.imagine)}')`:''}"><b>${p.imagine?'':pct+'%'}</b></span><div><h3>${esc(p.nume)}</h3><div class="dp-tags"><span class="dp-t">📡 ${(p.surse||[]).length} surse</span><span class="dp-t">🎬 ${n.gata} gata</span><span class="dp-t wa">📨 ${n.trimise} ${n.trimise===1?'trimis':'trimise'}</span><span class="dp-t ok">✅ ${n.postate} ${n.postate===1?'postat':'postate'}</span></div></div></a>`}
 function dpClip(c,i){const s=clipSt(c),src=c.url||c.fisier||'',pa=ACC().filter(a=>a.produsId&&a.produsId===capPid(c)),A=pa.length?pa:ACC();
- return `<div class="dp-c ${s.postat?'done':''}" style="animation-delay:${Math.min(i,8)*40}ms"><div class="dp-v">${src?(c.thumb?`<button class="thumbbtn" style="background-image:url('${esc(c.thumb)}')" data-src="${esc(src)}" onclick="dpPlay(this)" aria-label="Pornește clipul"><span>▶</span></button>`:`<video src="${esc(src)}" controls playsinline preload="metadata"></video>`):(c.thumb?`<div class="thumbbtn" style="background-image:url('${esc(c.thumb)}');cursor:default"></div>`:'<div class="nov">Clipul nu are încă fișier</div>')}<span class="nr">#${esc((c.id.match(/(\d+)$/)||[,i+1])[1])}</span>${(st.depost[c.id]||{}).descarcat?'<span class="dlb">⬇ Descărcat</span>':''}<span class="st ${s.postat?'ok':''}">${s.postat?'✅ Postat':s.trimis?'📨 Trimis':'🎬 Gata'}</span></div>
+ return `<div class="dp-c ${s.postat?'done':''}" style="animation-delay:${Math.min(i,8)*40}ms"><div class="dp-v">${src?(c.thumb?`<button class="thumbbtn" style="background-image:url('${esc(c.thumb)}')" data-src="${esc(src)}" onclick="dpPlay(this)" aria-label="Pornește clipul"><span>▶</span></button>`:`<video src="${esc(src)}" controls playsinline preload="metadata"></video>`):(c.thumb?`<div class="thumbbtn" style="background-image:url('${esc(c.thumb)}');cursor:default"></div>`:(/^https?:/.test(c.sursa||'')?`<a class="nov nov-l" href="${esc(c.sursa)}" target="_blank" rel="noopener"><span>Doar link, fără fișier</span><b>Deschide pe ${/tiktok/.test(c.sursa)?'TikTok':/instagram/.test(c.sursa)?'Instagram':'sursă'} ↗</b></a>`:'<div class="nov">Clipul nu are încă fișier</div>'))}<span class="nr">#${esc((c.id.match(/(\d+)$/)||[,i+1])[1])}</span>${(st.depost[c.id]||{}).descarcat?'<span class="dlb">⬇ Descărcat</span>':''}<span class="st ${s.postat?'ok':''}">${s.postat?'✅ Postat':s.trimis?'📨 Trimis':'🎬 Gata'}</span></div>
  <div class="dp-cb"><div><h4>${esc(c.titlu||'Clip '+(i+1))}</h4>${c.sursa?`<small>Sursă: ${/^https?:/.test(c.sursa)?`<a href="${esc(c.sursa)}" target="_blank" rel="noopener" style="text-decoration:underline">${esc((c.sursa.match(/@[^/]+/)||[c.sursa.replace(/^https?:\/\/(www\.)?/,'').slice(0,28)])[0])} ↗</a>`:esc(c.sursa)}</small>`:''}</div>
  ${((tx,ds)=>tx||ds?`<div class="dp-idei">${tx?`<div class="dp-ix dp-ix--ecran"><small>💬 Idee text pe ecran <em>doar idee, nu e pe video</em></small><div class="dp-ecran"><span class="txt">${esc(tx)}</span></div><div class="dp-ib">${txList(c).length>1?`<button onclick="dpAlt(this,'${esc(c.id)}')">↻ Altă idee</button>`:''}<button onclick="dpCopy(this)">Copiază</button></div></div>`:''}${ds?`<div class="dp-ix dp-ix--desc"><small>📝 Descriere</small><span class="txt">${esc(ds)}</span><div class="dp-ib"><button onclick="dpCopy(this)">Copiază</button></div></div>`:''}</div>`:'')(txOf(c),c.descriere||capOf(c,clipNr(c)))}
  <div class="dp-row">${src?((dl=>`<a class="btn dp-dl ${dl?'done':''}" href="${esc(src)}" download onclick="dpDl(this,'${esc(c.id)}')">${dl?`✓ Descărcat <small>${dl.slice(8,10)}.${dl.slice(5,7)}</small>`:'⬇ Descarcă'}</a>`)((st.depost[c.id]||{}).descarcat)):''}<button class="dp-tg ${s.postat?'on':''}" onclick="dpToggle('${esc(c.id)}')"><i>${s.postat?'✓':''}</i>Postat</button></div>
@@ -448,6 +516,12 @@ function renderDP(v,id){const all=PP();
  <div class="dp-k"><div><b>${all.length}</b><span>produse</span></div><div><b>${T.gata}</b><span>clipuri gata</span></div><div><b>${T.trimise}</b><span>trimise</span></div><div><b>${T.postate}</b><span>postate</span></div></div>
  ${ps.length?`<div class="dp-list">${ps.map(dpCard).join('')}</div>`:empty('🚀','Niciun produs de postat')}`}
 /* ===== Structura v3: Produse (conturi + clipuri) și Competitori (reclame, organic, magazine) ===== */
+/* Magazinele pentru care căutăm produse. Un produs nou fără magazin ales cade la „Altele”. */
+const MAGAZINE=[['nevyk','NEVYK','👕','Haine'],['lucemira','Lucemira','🛍️','Magazin universal']];
+const magOf=p=>(p&&p.magazin)||'altele';
+const magNume=m=>(MAGAZINE.find(x=>x[0]===m)||[m,'Altele'])[1];
+let MF=(()=>{try{return localStorage.getItem('radar_mag')||'toate'}catch(e){return 'toate'}})();
+window.setMF=m=>{MF=m;try{localStorage.setItem('radar_mag',m)}catch(e){}render()};
 const ALLP=()=>{const m=new Map();D.produse.forEach(p=>m.set(p.id,Object.assign({},p)));PP().forEach(p=>m.set(p.id,Object.assign({},m.get(p.id)||{},p)));return[...m.values()]};
 const accsOf=pid=>ACC().filter(a=>a.produsId===pid);
 const ORG=()=>arr('competitoriOrganic').filter(x=>x&&x.id);
@@ -457,9 +531,14 @@ const profUrl=a=>a.url||(pk(a)==='tt'?'https://www.tiktok.com/@'+a.handle:'https
 let PT='clipuri',CT='reclame',CP='';
 function prodCard(p,i){const n=dpCount(p),A=accsOf(p.id),pct=n.gata?Math.round(n.postate/n.gata*100):0,c=compN(p.id);
  return `<a class="p3" style="animation-delay:${Math.min(i,12)*30}ms" href="#/produs/${encodeURIComponent(p.id)}"><div class="p3-img" ${p.imagine?`style="background-image:url('${esc(p.imagine)}')"`:''}>${p.imagine?'':'<span>📦</span>'}${n.gata?`<b class="p3-n">${n.gata} clipuri</b>`:''}</div>
- <div class="p3-b"><h3>${esc(p.nume)}</h3><div class="p3-acc">${A.length?A.map(a=>avatar(a,22)).join(''):'<small>Fără conturi încă</small>'}</div>
- <div class="dp-prog" style="margin:4px 0 2px"><i style="width:${pct}%"></i></div><div class="p3-m"><span><b>${n.postate}</b>/${n.gata} postate</span><span>🥊 <b>${c}</b> competitori</span></div></div></a>`}
-function accRow(p){const A=accsOf(p.id);
+ <div class="p3-b"><span class="p3-mag m-${esc(magOf(p))}">${esc(magNume(magOf(p)))}</span><h3>${esc(p.nume)}</h3>${A.length?`<div class="p3-acc">${A.map(a=>avatar(a,22)).join('')}</div>`:''}
+ ${n.postate?`<div class="dp-prog"><i style="width:${pct}%"></i></div>`:''}<div class="p3-m"><span><b>${n.gata}</b> clipuri</span>${n.postate?`<span><b>${n.postate}</b> postate</span>`:''}<span><b>${c}</b> competitori</span></div></div></a>`}
+function buyLinks(id){const base=((window.BOT_DATA||{}).cumparaLinkuri||{})[id]||[];let loc=[];try{loc=JSON.parse(localStorage.getItem('radar_cumpara_'+id)||'[]')}catch(e){}return base.map(x=>({...x,fix:true})).concat(loc.map((x,i)=>({...x,idx:i})))}
+function radarAddLink(id){const inp=document.getElementById('buy-in');if(!inp)return;let u=(inp.value||'').trim();if(!u)return;if(!/^https?:\/\//i.test(u))u='https://'+u;let loc=[];try{loc=JSON.parse(localStorage.getItem('radar_cumpara_'+id)||'[]')}catch(e){}loc.push({url:u});localStorage.setItem('radar_cumpara_'+id,JSON.stringify(loc));location.reload()}
+function radarDelLink(id,i){let loc=[];try{loc=JSON.parse(localStorage.getItem('radar_cumpara_'+id)||'[]')}catch(e){}loc.splice(i,1);localStorage.setItem('radar_cumpara_'+id,JSON.stringify(loc));location.reload()}
+function buyBlock(p){const L=buyLinks(p.id);const rows=L.map(x=>{let host='link';try{host=new URL(x.url).hostname.replace(/^www\./,'')}catch(e){}return `<div class="buy-r"><a href="${esc(x.url)}" target="_blank" rel="noopener"><b>${esc(x.eticheta||host)}</b><small>${esc(host)} ↗</small></a>${x.fix?'':`<button class="buy-x" title="Șterge linkul" onclick="radarDelLink('${esc(p.id)}',${x.idx})">✕</button>`}</div>`}).join('');return `<div class="p3-lbl">Unde îl cumperi${L.length?` · ${L.length}`:''}</div>${rows?`<div class="buy-l">${rows}</div>`:'<p class="sub" style="margin:4px 0 8px">Niciun link încă.</p>'}<div class="buy-add"><input id="buy-in" placeholder="Lipește linkul (Alibaba, magazin etc.)"><button class="btn" onclick="radarAddLink('${esc(p.id)}')">＋ Adaugă</button></div>`}
+function refBlock(p){const R=Array.isArray(p.referinta)?p.referinta:[];if(!R.length)return'';return `<div class="p3-lbl">Poză de referință pentru Alibaba</div><p class="sub" style="margin:4px 0 8px">Salvează poza și folosește căutarea după imagine pe Alibaba (iconița cu aparat foto din bara de căutare).</p><div class="ref-g">${R.map((r,k)=>`<div class="ref-i"><a href="${esc(r)}" target="_blank" rel="noopener"><img src="${esc(r)}" alt="Poză de referință ${k+1}"></a><a class="ref-d" href="${esc(r)}" download="${esc(p.id)}-referinta-${k+1}.jpg">⬇ Descarcă</a></div>`).join('')}</div>`}
+ function accRow(p){const A=accsOf(p.id);
  return `<div class="p3-accs">${A.map(a=>`<a class="acc" target="_blank" rel="noopener" href="${esc(profUrl(a))}">${avatar(a,30)}<span><b>@${esc(a.handle)}</b><small>${pk(a)==='tt'?'TikTok':'Instagram'}</small></span><button class="ed" onclick="event.preventDefault();event.stopPropagation();accModal('${esc(a.id)}')">✎</button></a>`).join('')}<button class="addacc" onclick="accModal(null,'${esc(p.id)}')">＋ Cont Instagram / TikTok</button></div>`}
 function clipsBlock(p){const n=dpCount(p),cl=clipsOf(p).filter(c=>{const s=clipSt(c);return DPF==='toate'||(DPF==='postate'?s.postat:!s.postat)});
  if(!n.gata)return empty('🎬','Încă nu sunt clipuri gata pentru produsul ăsta');
@@ -477,13 +556,14 @@ function compBlock(pid,showProd){const C=compOf(pid),q=x=>match(x);const L={recl
 function renderProd(v,id){const p=ALLP().find(x=>x.id===id);if(!p){v.innerHTML=empty('❓','Produs inexistent');return}
  const n=dpCount(p),c=compN(p.id);
  v.innerHTML=`<a class="back" href="#/produse">← Toate produsele</a><div class="hero p3-hero"><div class="pimg" ${img(p)}>${p.imagine?'':'<div class="ph">📦</div>'}</div><div>${p.brand?`<span class="bd">${esc(p.brand)}</span>`:''}<h1 style="margin-top:10px">${esc(p.nume)}</h1>${p.pret!=null?`<div class="price" style="font-size:22px">${money(p.pret,p.moneda)}${p.pretVechi?`<s>${money(p.pretVechi,p.moneda)}</s>`:''}</div>`:''}${p.descriere?`<p class="sub" style="margin-top:10px">${esc(p.descriere)}</p>`:''}
- <div class="p3-lbl">Conturile produsului</div>${accRow(p)}
+ <div class="p3-lbl">Conturile produsului</div>${accRow(p)}${refBlock(p)}${buyBlock(p)}
  <div class="stats"><div class="st"><b>${n.gata}</b><span>clipuri gata</span></div><div class="st"><b>${n.trimise}</b><span>${n.trimise===1?'trimis':'trimise'}</span></div><div class="st"><b>${n.postate}</b><span>${n.postate===1?'postat':'postate'}</span></div><div class="st"><b>${c}</b><span>competitori</span></div></div>${p.url?`<a class="btn" style="margin-top:14px" target="_blank" rel="noopener" href="${esc(p.url)}">Vezi pe site ↗</a>`:''}</div></div>
- <div class="ptabs">${[['clipuri','🎬 Clipuri'],['competitori','🥊 Competitori'],['surse','📡 Surse']].map(([k,t])=>`<button class="ptab ${PT===k?'on all':''}" onclick="PT='${k}';render()">${t}</button>`).join('')}</div>
+ <div class="ptabs">${[['clipuri','Clipuri'],['competitori','Competitori'],['surse','Surse']].map(([k,t])=>`<button class="ptab ${PT===k?'on all':''}" onclick="PT='${k}';render()">${t}</button>`).join('')}</div>
  ${PT==='clipuri'?clipsBlock(p):PT==='competitori'?compBlock(p.id,false):((p.surse||[]).length?`<div class="dp-src">${p.surse.map(s=>`<a ${s.url?`href="${esc(s.url)}" target="_blank" rel="noopener"`:''}><em>${esc(/tik/i.test(s.platforma||'')?'TT':/insta/i.test(s.platforma||'')?'IG':'META')}</em>${esc(s.cont||s.url||'sursă')}</a>`).join('')}</div>`:empty('📡','Nicio sursă încă'))}`}
-function renderProduse(v){const ps=ALLP().filter(p=>!Q||JSON.stringify(p).toLowerCase().includes(Q));const T=ps.map(dpCount).reduce((a,b)=>({gata:a.gata+b.gata,trimise:a.trimise+b.trimise,postate:a.postate+b.postate}),{gata:0,trimise:0,postate:0});
+function renderProduse(v){const toate=ALLP().filter(p=>!Q||JSON.stringify(p).toLowerCase().includes(Q));const ps=MF==='toate'?toate:toate.filter(p=>magOf(p)===MF);const nrMag=m=>toate.filter(p=>magOf(p)===m).length;const fara=nrMag('altele');const T=ps.map(dpCount).reduce((a,b)=>({gata:a.gata+b.gata,trimise:a.trimise+b.trimise,postate:a.postate+b.postate}),{gata:0,trimise:0,postate:0});
  v.innerHTML=`<h1>Produse</h1><p class="sub">Intră pe un produs: clipurile lui, conturile lui de Instagram și TikTok, competitorii.</p>
- <div class="dp-k"><div><b>${ps.length}</b><span>produse</span></div><div><b>${T.gata}</b><span>clipuri gata</span></div><div><b>${T.trimise}</b><span>trimise</span></div><div><b>${T.postate}</b><span>postate</span></div></div>
+ <div class="dp-f"><button class="${MF==='toate'?'on':''}" onclick="setMF('toate')">Toate · ${toate.length}</button>${MAGAZINE.map(([id,n,ic,d])=>`<button class="${MF===id?'on':''}" title="${esc(d)}" onclick="setMF('${id}')"><i class="mdot m-${id}"></i>${esc(n)} · ${nrMag(id)}</button>`).join('')}${fara?`<button class="${MF==='altele'?'on':''}" onclick="setMF('altele')">Fără magazin · ${fara}</button>`:''}</div>
+ <div class="rp-sum"><span><b>${ps.length}</b> produse</span><span><b>${T.gata}</b> clipuri</span><span><b>${T.trimise}</b> trimise</span><span><b>${T.postate}</b> postate</span></div>
  ${ps.length?`<div class="p3-grid">${ps.map(prodCard).join('')}</div>`:empty('📦','Niciun produs')}`}
 function renderComp(v){const ps=ALLP();const pid=ps.some(p=>p.id===CP)?CP:'';
  v.innerHTML=`<h1>Competitori</h1><p class="sub">Separat de produsele noastre: cine rulează reclame, cine crește organic și ce magazine vând același lucru.</p>
